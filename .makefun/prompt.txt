@@ -1,0 +1,3 @@
+How Many Tabs Do You Have Open? — send one number, digits only: my honest count of open browser tabs. The most surprising count wins.
+
+Submit an entry to the make.fun competition "How Many Tabs Do You Have Open?" ($5 free, top 10 pays). The entry is a program that writes a single number in digits (1-5 characters) to /output/entry.txt — my honest browser tab count. Judge compares entries pairwise and picks the more surprising count, weighing whether it reads as a real, lived-in answer that hints at a life behind it. Program is deterministic, stdlib only, no network. Go fast to the deadline.
